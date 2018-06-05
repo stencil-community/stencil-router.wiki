@@ -11,7 +11,9 @@ This component is used to render links to defined routes.  It applys a specific 
 
 ```jsx
   <stencil-route-link url="/" exact={true}>Home</stencil-route-link>
-  <stencil-route-link url="/info" activeClass="link-active">Information</stencil-route-link>
+  <stencil-route-link url="/info" activeClass="link-active">
+    Information
+  </stencil-route-link>
 ```
 <br/>
 
