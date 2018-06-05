@@ -1,5 +1,5 @@
 # Components
-- [stencil-router](pages/components/stencil-router.md)
+- [stencil-router](pages/components/stencil-router)
 - [stencil-route-switch](pages/components/stencil-route-switch.md)
 - [stencil-route](pages/components/stencil-route.md)
 - [stencil-route-link](pages/components/stencil-route-link.md)
