@@ -7,6 +7,7 @@ This component renders based on whether the supplied url matches the current loc
 | **componentProps**  | *key/value Object*  | a key value object(`{ 'red': true, 'blue': 'white'}`) containing props that should be passed to the defined component when rendered.
 | **routeRender**     | *function*   | function that accepts props as an argument. If this exists it will be used in place of the component defined.
 | **exact**           | *boolean*   | If true then only render this route when the url matches exactly to the location, if false it will render if the current url 'matches' the url defined.
+<br/>
 
 ### Basic usage
 
