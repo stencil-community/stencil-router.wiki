@@ -6,7 +6,7 @@ You should have one single stencil-router component in your project.  This compo
   | **historyType** | *browser* OR *hash*      | The history type that you would like the router to use. default is **browser** (html5 pushState)
   | **titleSuffix** | *string*      | A suffix to append to the page title whenever it's updated through RouteTitle
 
-### Basic usage
+## Basic usage
 
 ```jsx
 <stencil-router>
