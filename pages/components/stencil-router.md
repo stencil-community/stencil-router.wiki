@@ -9,7 +9,7 @@ You should have one single stencil-router component in your project.  This compo
 ## Basic usage
 
 ```jsx
-<stencil-router>
+<stencil-router titleSuffix="My App - ">
   <stencil-route-switch scrollTopOffset={0}>
     <stencil-route url="/" component="landing-page" exact={true} />
     <stencil-route url="/demos" component="demos-page" />
