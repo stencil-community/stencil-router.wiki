@@ -7,13 +7,6 @@ Use the `stencil-route-switch` anytime you have multiple routes that you would l
 <br/>
 
 ### Basic usage
-In the following example:
-- If the route is `/` the first route would match and the `landing-page` component would be displayed
-- If the route is `/demos` the second route would match and the `demos-page` component would be displayed
-- If the route is `/something` the third route would match and the `catch-all` component would be displayed
-
-*NOTE*: The third route does not have a `url` prop so it will match everything that was not caught by the previous 2.
-
 ```jsx
 <stencil-router>
   <stencil-route-switch scrollTopOffset={0}>
@@ -23,4 +16,10 @@ In the following example:
   </stencil-route-switch>
 </stencil-router>
 ```
-<br/>
+
+In the following example:
+- If the route is `/` the first route would match and the `landing-page` component would be displayed
+- If the route is `/demos` the second route would match and the `demos-page` component would be displayed
+- If the route is `/something` the third route would match and the `catch-all` component would be displayed
+
+**NOTE**: The third route does not have a `url` prop so it will match everything that was not caught by the previous 2.
