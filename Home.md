@@ -4,6 +4,7 @@
 - [stencil-route](stencil-route)
 - [stencil-route-link](stencil-route-link)
 - [stencil-route-redirect](stencil-route-redirect)
+- [stencil-route-title](stencil-route-title)
 
 # Tutorials
 - [Create a Not Found route](Create-a-Not-Found-route)
