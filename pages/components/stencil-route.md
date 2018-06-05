@@ -13,3 +13,19 @@ This component renders based on whether the supplied url matches the current loc
 ```jsx
   <stencil-route url="/" component="landing-page" exact={true} />
 ```
+
+## Passing props to the component
+
+```jsx
+  <stencil-route url="/" component="landing-page" componentProps={{ firstName: 'Ellie' }} />
+```
+
+## Using a routeRender function
+
+```jsx
+  <stencil-route url="/" exact={true} routeRender={
+    (props: { [key: string]: any}) => {
+      return <span>Hello {props.firstName}</span>;
+    }
+  } />
+```
