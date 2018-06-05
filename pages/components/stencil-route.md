@@ -2,7 +2,7 @@ This component renders based on whether the supplied url matches the current loc
 
 | property            | type          | description                     |
 |:------------------- |:-------------:| ------------------------------- |
-| **url**             | *string*      | the pathname to match on.  Accepts paths similar to expressjs.  So that you can define parameters in the url `/foo/:bar` where bar would be available in incoming props.
+| **url**             | *string*, *array*      | the pathname to match on.  Accepts paths similar to expressjs.  So that you can define parameters in the url `/foo/:bar` where bar would be available in incoming props.
 | **component**       | *string*      | the component name that you would like the route to render
 | **componentProps**  | *key/value Object*  | a key value object(`{ 'red': true, 'blue': 'white'}`) containing props that should be passed to the defined component when rendered.
 | **routeRender**     | *function*   | function that accepts props as an argument. If this exists it will be used in place of the component defined.
@@ -15,6 +15,25 @@ This component renders based on whether the supplied url matches the current loc
   <stencil-route url="/" component="landing-page" exact={true} />
 ```
 <br/>
+
+### Match multiple known routes
+
+```jsx
+  <stencil-route url={["/", "home"]} component="landing-page" exact={true} />
+```
+<br/>
+
+### Match unknown routes
+It is possible that you might want to match based on any possible segment or have named captures
+In that case you can specify these in the url prop.
+
+```jsx
+  <stencil-route url="/page/:pageNum(\\d+)" component="page-item" />
+  <stencil-route url="/user/:name?" component="user-page" />
+  <stencil-route url="/user*" component="user-page" />
+```
+<br/>
+
 
 ### Passing props to the component
 
