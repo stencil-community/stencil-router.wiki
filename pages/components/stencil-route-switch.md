@@ -17,7 +17,7 @@ Use the `stencil-route-switch` anytime you have multiple routes that you would l
 </stencil-router>
 ```
 
-In the following example:
+In the above example:
 - If the route is `/` the first route would match and the `landing-page` component would be displayed
 - If the route is `/demos` the second route would match and the `demos-page` component would be displayed
 - If the route is `/something` the third route would match and the `catch-all` component would be displayed
