@@ -4,4 +4,28 @@ This component is used to render links to defined routes.  It applys a specific 
 |:------------------- |:-------------:| ------------------------------- |
 | **url**             | *string*      | the pathname to link to.
 | **exact**           | *boolean*     | If true then only apply the active class when the url matches exactly to the location.
-| **activeClass**     | *string*      | The class to apply if the link matches the current location. This defaults to 'link-active'.
+| **activeClass**     | *string*      | The class to apply if the link matches the current location. This defaults to `link-active`.
+<br/>
+
+### Basic usage
+
+```jsx
+  <stencil-route-link url="/" exact={true}>Home</stencil-route-link>
+  <stencil-route-link url="/info" activeClass="link-active">Information</stencil-route-link>
+```
+<br/>
+
+### Anchor attributes
+There are additional attributes that let you set specific attributes on the anchor tag that gets rendered rather than on the web component itself.
+
+```jsx
+  <stencil-route-link
+    url="/"
+    anchorClass="site-link"
+    anchorRole="link"
+    anchorTitle="Home link"
+    anchorTabIndex="2"
+  >
+    Home
+  </stencil-route-link>
+```
