@@ -6,9 +6,9 @@
 - [stencil-route-redirect](stencil-route-redirect)
 
 # Tutorials
-- [Create a not found route](not-found-route)
-- [Create a custom link on a button](custom-link)
-- [Create a redirect](redirect)
-- [Enforce authenication for some routes](enforce-auth)
-- [Set parameters within links](route-params)
-- [Set state for a route](route-state)
+- [Create a Not Found route](Create-a-Not-Found-route)
+- [Create a custom link on a button](Create-a-custom-link-on-a-button)
+- [Create a redirect](Create-a-redirect)
+- [Enforce authenication for some routes](Enforce-authentication-for-some-routes)
+- [Set parameters within links](Set-parameters-within-links)
+- [Set state for a route](Set-state-for-a-route)
