@@ -8,19 +8,22 @@ This component renders based on whether the supplied url matches the current loc
 | **routeRender**     | *function*   | function that accepts props as an argument. If this exists it will be used in place of the component defined.
 | **exact**           | *boolean*   | If true then only render this route when the url matches exactly to the location, if false it will render if the current url 'matches' the url defined.
 
-## Basic usage
+### Basic usage
 
 ```jsx
   <stencil-route url="/" component="landing-page" exact={true} />
 ```
+<br/>
 
-## Passing props to the component
+### Passing props to the component
 
 ```jsx
-  <stencil-route url="/" component="landing-page" componentProps={{ firstName: 'Ellie' }} />
+  <stencil-route url="/" component="landing-page"
+    componentProps={{ firstName: 'Ellie' }} />
 ```
+<br/>
 
-## Using a routeRender function
+### Using a routeRender function
 
 ```jsx
   <stencil-route url="/" exact={true} routeRender={
