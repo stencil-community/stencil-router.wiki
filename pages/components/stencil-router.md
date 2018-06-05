@@ -3,7 +3,7 @@ You should have one single stencil-router component in your project.  This compo
   | property            | type          | description                     |
   |:------------------- |:-------------:| ------------------------------- |
   | **root** | *string*      | The root path of that the router is responsible for. All routes and links will resolve from this root.
-  | **historyType** | *browser* | *hash*      | The history type that you would like the router to use. default is **browser** (html5 pushState)
+  | **historyType** | *browser* OR *hash*      | The history type that you would like the router to use. default is **browser** (html5 pushState)
   | **titleSuffix** | *string*      | A suffix to append to the page title whenever it's updated through RouteTitle
 
 ### Basic usage
