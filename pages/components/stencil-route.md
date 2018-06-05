@@ -26,6 +26,9 @@ This component renders based on whether the supplied url matches the current loc
 
 ### Using a routeRender function
 
+There are times where your route will not need an entire component.  For those occations you can use
+the `routeRender` prop. This allows you to supply a function that accepts props object as the argument and returns jsx.
+
 ```jsx
   <stencil-route url="/" exact={true} routeRender={
     (props: { [key: string]: any}) => {
