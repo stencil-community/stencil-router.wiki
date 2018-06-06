@@ -1,4 +1,4 @@
-There are a few different was to make a redirect using the Stencil Router.  We will cover these and try to identify which fits best for your use case.
+There are a few different approaches to creating a redirect using the Stencil Router.  We will cover these and try to identify which fits best for your use case.
 
 The following example shows a declarative redirect using `stencil-route-redirect`. Most likely you would use this if
 there is an application or component state that would require a redirect.
