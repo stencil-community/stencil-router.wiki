@@ -11,5 +11,5 @@
 - [Create a redirect](Create-a-redirect)
 - [Enforce authenication for some routes](Enforce-authentication-for-some-routes)
 - [Navigating Programmatically](Navigating-Programmatically)
-- [Set parameters within links](Set-parameters-within-links)
-- [Set state for a route](Set-state-for-a-route)
+- [Passing data to routes](Passing-data-to-routes)
+- Preventing page transitions (coming soon)

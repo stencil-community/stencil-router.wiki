@@ -3,7 +3,6 @@ Use the `stencil-route-switch` anytime you have multiple routes that you would l
 | property            | type          | description                     |
 |:------------------- |:-------------:| ------------------------------- |
 | **scrollTopOffset** | *number*      | scroll to a specific location on route change then set this property.  By default it does not scroll, but in most cases you will likely want to set it to `0` so that it scrolls back to the top of the content on page transition.
-
 <br/>
 
 ### Basic usage
