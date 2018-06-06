@@ -1,5 +1,6 @@
 There are a few different approaches to creating a redirect using the Stencil Router.  We will cover these and try to identify which fits best for your use case.
 
+#### Reacting to application state
 The following example shows a declarative redirect using `stencil-route-redirect`. Most likely you would use this if
 there is an application or component state that would require a redirect.
 ```jsx
@@ -21,6 +22,7 @@ export class TestDemoThree {
 }
 ```
 
+#### Responding to a user action
 The following example shows the use of a redirect using the router history api.  This is useful if you want to react
 to a user action.  In this case we are redirecting to a user detail page on a successful login.
 ```jsx
