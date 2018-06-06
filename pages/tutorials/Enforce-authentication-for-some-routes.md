@@ -45,9 +45,8 @@ Finally we will make use of this new Functional Component in place of a normal `
 <stencil-router titleSuffix="My App - ">
   <stencil-route-switch scrollTopOffset={0}>
     <stencil-route url="/" component="landing-page" exact={true} />
-    <PrivateRoute url="/user" component="user-info" componentProps={{ testing: true }}></PrivateRoute>
-    <PrivateRoute url="/org" component="org-info" componentProps={{ testing: true }}></PrivateRoute>
-    <stencil-route component="page-not-found" />
+    <PrivateRoute url="/user" component="user-info" />
+    <PrivateRoute url="/org" component="org-info" />
   </stencil-route-switch>
 </stencil-router>
 ```
