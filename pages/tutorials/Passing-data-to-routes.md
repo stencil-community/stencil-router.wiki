@@ -48,7 +48,7 @@ this.history.push({
 });
 ```
 
-Consumption of the data
+Consumption of the data with in the route
 ```jsx
 @Component({
   tag: 'search-results'
@@ -68,6 +68,7 @@ export class SearchResults {
 ### Route State Data
 Url appearance: `/detail`
 
+Programmatic Creation
 ```jsx
 this.history.push('/detail', { docname: docs });
 this.history.push({
@@ -78,6 +79,7 @@ this.history.push({
 );
 ```
 
+Consumption of the data with in the route
 ```jsx
 @Component({
   tag: 'test-demo-three'
