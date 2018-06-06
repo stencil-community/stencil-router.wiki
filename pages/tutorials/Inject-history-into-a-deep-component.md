@@ -1,3 +1,5 @@
+Note that currently `@Element() el: HTMLStencilElement;` is required for your component.
+
 ```jsx
 import { Component, Element, Prop } from '@stencil/core';
 import { RouterHistory, injectHistory } from '@stencil/router';
