@@ -58,7 +58,7 @@ export class SearchResults {
 
   render() {
     return (
-      <div>{this.history.query.searchText}</div>
+      <div>{this.history.location.query.searchText}</div>
     );
   }
 }
@@ -66,6 +66,8 @@ export class SearchResults {
 <br/>
 
 ### Route State Data
+Url appearance: `/detail`
+
 ```jsx
 this.history.push('/detail', { docname: docs });
 this.history.push({
