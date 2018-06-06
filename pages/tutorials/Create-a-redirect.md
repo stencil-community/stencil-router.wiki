@@ -1,8 +1,7 @@
-There are a few different approaches to creating a redirect using the Stencil Router.  We will cover these and try to identify which fits best for your use case.
+There are a few different approaches to creating a redirect using the [`stencil-router`](stencil-router).  We will cover these and try to identify which fits best for your use case.
 
 #### Reacting to application state
-The following example shows a declarative redirect using `stencil-route-redirect`. Most likely you would use this if
-there is an application or component state that would require a redirect.
+The following example shows a declarative redirect using [`stencil-route-redirect`](stencil-route-redirect). Most likely you would use this if there is an application or component state that would require a redirect.
 ```jsx
 @Component({
   tag: 'test-demo-three'

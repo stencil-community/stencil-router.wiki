@@ -19,8 +19,8 @@ const isAuthenticated = (): boolean => {
 }
 ```
 
-Then we will create a Functional Component that accepts props and returns a stencil-route.
-This route itself has a routeRender that checks for auth.  If auth fails it redirects to 
+Then we will create a Functional Component that accepts props and returns a [`stencil-route`](stencil-route).
+This route itself has a [routeRender](stencil-route#using-a-routerender-function) that checks for auth.  If auth fails it redirects to 
 a login page or whatever you supply as `failureRedirect`.
 ```jsx
 const PrivateRoute = ({ component, ...props}: { [key: string]: any}) => {
