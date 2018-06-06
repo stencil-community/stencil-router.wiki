@@ -26,7 +26,7 @@ This component renders based on whether the supplied url matches the current loc
 ### Match unknown routes
 It is possible that you might want to match based on any possible segment or have named captures
 In that case you can specify these in the url prop. In this case these are available within your component
-as props. More examples available in the [Route Params Tutorial](Passing-data-to-routes#Route-Params)
+as props. More examples available in the [Route Params Tutorial](Passing-data-to-routes#route-params)
 
 ```jsx
   <stencil-route url="/page/:pageNum(\\d+)" component="page-item" />
