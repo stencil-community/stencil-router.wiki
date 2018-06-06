@@ -68,7 +68,7 @@ export class SearchResults {
 ### Route State Data
 Url appearance: `/detail`
 
-Programmatic Creation
+Programmatic Creation (2 methods listed)
 ```jsx
 this.history.push('/detail', { docname: docs });
 this.history.push({
