@@ -24,6 +24,7 @@ export class UserDetail {
   }
 }
 ```
+<br/>
 
 ### Route Query Parameters
 Url appearance
@@ -56,6 +57,7 @@ export class SearchResults {
   }
 }
 ```
+<br/>
 
 ### Route State Data
 ```jsx
