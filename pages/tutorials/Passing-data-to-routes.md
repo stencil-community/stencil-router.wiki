@@ -2,8 +2,9 @@ There are multiple ways that you can pass data to routes and for routes to read 
 
 **NOTE:** This list does not include passing props directly to a route. Info on that can be found in the [`stencil-route`](stencil-route) component.
 
-- [Route Params]
-- [Route Query Parameters](#Route Query Parameters)
+- [Route Params](#route-params)
+- [Route Query Parameters](#route-query-parameters)
+- [Route State Data](#route-state-data)
 
 ### Route Params
 Route definition
