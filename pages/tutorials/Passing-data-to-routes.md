@@ -5,8 +5,12 @@ There are multiple ways that you can pass data to routes and for routes to read 
 - [Route Params](#route-params)
 - [Route Query Parameters](#route-query-parameters)
 - [Route State Data](#route-state-data)
+<br/>
 
 ### Route Params
+Url appearance: `/user/12345`
+
+
 Route definition
 ```jsx
 <stencil-route url="/user/:userId" component="user-detail" />
@@ -31,10 +35,8 @@ export class UserDetail {
 <br/>
 
 ### Route Query Parameters
-Url appearance
-```
-/search?searchText='Madison'
-```
+Url appearance: `/search?searchText='Madison'`
+
 
 Programmatic Creation
 ```jsx
