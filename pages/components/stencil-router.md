@@ -1,4 +1,4 @@
-You should have one single stencil-router component in your project.  This component controls all interactions with the browser history and it aggregates updates through an event system.
+You should have one single `stencil-router` component in your project.  This component controls all interactions with the browser history and it aggregates updates through an event system.
 
 | property            | type          | description                     |
 |:------------------- |:-------------:| ------------------------------- |
