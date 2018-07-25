@@ -12,4 +12,5 @@
 - [Enforce authenication for some routes](Enforce-authentication-for-some-routes)
 - [Navigating Programmatically](Navigating-Programmatically)
 - [Passing data to routes](Passing-data-to-routes)
+- [Inject history into a deep component](Inject-history-into-a-deep-component)
 - Preventing page transitions (coming soon)

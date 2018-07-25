@@ -1,4 +1,8 @@
-Note that currently you must have an attribute with the `@Element()` decorator.
+Sometimes you want to access history deep into a component tree.  Thankfully we have a way
+for you to access history without need to drill the prop all the way down.  This is by using
+`injectHistory`. This function accepts a component and then passes history as a prop.
+
+Note that currently you **must** have an attribute with the `@Element()` decorator.
 
 ```jsx
 import { Component, Element, Prop } from '@stencil/core';
