@@ -9,7 +9,7 @@
 # Tutorials
 - [Create a Not Found route](Create-a-Not-Found-route)
 - [Create a redirect](Create-a-redirect)
-- [Enforce authenication for some routes](Enforce-authentication-for-some-routes)
+- [Enforce authentication for some routes](Enforce-authentication-for-some-routes)
 - [Navigating Programmatically](Navigating-Programmatically)
 - [Passing data to routes](Passing-data-to-routes)
 - Creating nested routes (coming soon)
